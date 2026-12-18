@@ -12,7 +12,7 @@ Hi there🪽, I'm Mustafa Yusuf Daşdemir
 </p>
 
 <p align="center">
-<code><i>"<!-- DAILY_FACT_START -->Occlusion culling skips rendering objects hidden from the camera.<!-- DAILY_FACT_END -->"</i></code>  
+<code><i>"<!-- DAILY_FACT_START -->Network latency should be hidden using prediction techniques.<!-- DAILY_FACT_END -->"</i></code>  
 </p>  
 
 ---
