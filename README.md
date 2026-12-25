@@ -12,7 +12,7 @@ Hi there🪽, I'm Mustafa Yusuf Daşdemir
 </p>
 
 <p align="center">
-<code><i>"<!-- DAILY_FACT_START -->Draw calls are often more expensive than polygon count.<!-- DAILY_FACT_END -->"</i></code>  
+<code><i>"<!-- DAILY_FACT_START -->Optimization is a continuous process, not a final step.<!-- DAILY_FACT_END -->"</i></code>  
 </p>  
 
 ---
